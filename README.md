@@ -1,39 +1,39 @@
 # Hi, I'm Martin Fischer
-I'm a frontend developer based in Norway but open to explore the world. I have transitioned from a background in teaching to the world of development. I am currently working as a frontend developer at DNB, building components for their corporate credit hub.
 
-After years in the classroom, I decided to pursue my long-standing interest in technology. My experience as a teacher and my studies at Noroff have given me a user-focused mindset and strong communication skills. Today, I enjoy building responsive, inclusive, and easy to understand web interfaces, and I'm constantly learning to improve my skills and broaden my toolset.
+I'm a developer working in Norway, but also open to exploring the world. I'm joining Plantasjen 1st January as a fullstack developer, working on their e-commerce, and bring with me experience from DNB, where I worked on an AI assistant project and built components for their corporate credit hub. 
 
----
-
-## 🌱 What I'm Currently Working On
-- Building out DNBs newest AI solution 
-- Building components for DNB's corporate credit portal
-- Creating a website for my first client, Stavanger Board Game Club
-- Developing a Eurovision-themed party app with multiplayer quiz and scoreboard functionality
-- Learning more about testing, backend basics, and performance optimization
+After years in the classroom, I decided to pursue my long-standing interest in technology. My experience as a teacher and my studies at Noroff have given me a user-focused mindset and strong communication skills. Today, I enjoy building responsive, inclusive, and easy to understand web interfaces, and I'm constantly learning to improve my skills and broaden my toolset. From the financing sector at DNB I bring with me high expectations to stable service and usability, which is also the foundation of the work I do at Plantasjen.
 
 ---
 
-## 🛠 Tech Stack
-- **Frontend:** React, TypeScript, Tailwind CSS, Bootstrap
-- **Backend:** Sanity, Firebase, Supabase
-- **Tools:** GitHub, GitLab, Jira, Figma, Storybook
+## 🌱 What I'm working on
+- Getting ready for fullstack e-commerce at Plantasjen
+- [Skretcher](https://github.com/mamf92/scretcher), a demo shop with WebMCP tools and a live demo that times AI assistants shopping with and without them
+- A new design for [Stavanger Board Game Club](https://github.com/mamf92/sbsk-website), my first client
+- Writing about UX and new web tech at [mamf.no/writing](https://mamf.no/writing)
 
----
-
-## ✨ A Few Highlights
+## ✨ Highlights
 - Built components for DNB's corporate credit hub as a frontend developer
-- Former teacher, now applying my skills to create intuitive UI and accessible UX
-- Focused on building accessible and inclusive web experiences
+- Contributed to an AI assistant project at DNB
+
+## 🧩 Recent side projects
+- [Nisseoppdrag](https://nisseoppdrag.no), a Christmas party game for workplaces with weekly missions, badges and a leaderboard
+- [CodeType](https://codetypingpractice.netlify.app), a typing trainer that uses real TypeScript, React and Tailwind code
 
 ---
 
-## 📫 Let's Connect
-- **LinkedIn:** [https://www.linkedin.com/in/mamf92/]
-- **GitHub Pages Portfolio:** [https://mamf.no]
+## 🛠 Tech stack
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS, Zustand
+- **Backend and data:** Supabase, Sanity, Firebase, Zod
+- **Testing and tooling:** Vitest, Playwright, Storybook, GitHub Actions, Figma, Jira
+- **Working with AI:** agentic workflows and context management, including ways to give coding agents better context so they work faster, cheaper and more accurately.
 
 ---
+
+## 📫 Let's connect
+- **Portfolio:** [mamf.no](https://mamf.no)
+- **LinkedIn:** [linkedin.com/in/mamf92](https://www.linkedin.com/in/mamf92/)
 
 > "I believe everyone should feel welcome on the web, no matter their background, skill level, or device."
 
-Thanks for stopping by
+Thanks for stopping by!
